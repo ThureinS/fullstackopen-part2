@@ -1,11 +1,17 @@
 import Content from "./Content";
 import Header from "./Header";
 
-const Course = ({ course }) => {
+const Course = ({ courses }) => {
   return (
     <div>
-      <Header header={course.name} />
-      <Content content={course.parts} />
+      {courses.map((course) => {
+        return (
+          <div key={course.id}>
+            <Header header={course.name} />
+            <Content content={course.parts} />
+          </div>
+        );
+      })}
     </div>
   );
 };

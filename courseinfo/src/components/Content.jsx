@@ -11,7 +11,7 @@ const Content = ({ content }) => {
       {content.map((part) => (
         <Part key={part.id} name={part.name} exercise={part.exercises} />
       ))}
-      <p>total of {total} exercises</p>
+      <h4>total of {total} exercises</h4>
     </div>
   );
 };
