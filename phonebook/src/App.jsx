@@ -15,6 +15,13 @@ const App = () => {
     const nameObj = {
       name: newName,
     };
+
+    for (let person of persons) {
+      if (person.name === newName) {
+        alert(`${newName} is already added to phonebook`);
+        return;
+      }
+    }
     setPersons(persons.concat(nameObj));
     setNewName("");
   };
